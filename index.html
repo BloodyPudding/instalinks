@@ -276,6 +276,34 @@
             transform: translate(2px, -2px);
         }
 
+        /* Группа игр */
+        .games {
+            margin-top: clamp(14px, 2.5svh, 24px);
+        }
+
+        .games h2 {
+            margin: 0 0 8px 4px;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            color: var(--muted);
+            opacity: .7;
+        }
+
+        /* Заглушка: карточка без ссылки */
+        .card.soon {
+            opacity: .55;
+            border-style: dashed;
+            box-shadow: none;
+        }
+
+        .card.soon:hover {
+            transform: none;
+            border-color: var(--line);
+            background: var(--card);
+        }
+
         /* Круглые кнопки с одной иконкой */
         .icons {
             display: flex;
@@ -398,16 +426,26 @@
                     <span class="text"><span class="title">Игровой дневник</span><span class="note">Отзывы и стата из Steam каждый день</span></span>
                     <span class="arrow" aria-hidden="true">↗</span>
                 </a>
-                <a class="card" href="https://pharloom.bloodypudding.com/" target="_blank" rel="noopener">
-                    <span class="badge"><span class="icon" style="--icon: url(img/icons/cat.svg)" aria-hidden="true"></span></span>
-                    <span class="text"><span class="title">Фарлум</span><span class="note">Плюшевый 3D-кот: погладь и покорми</span></span>
-                    <span class="arrow" aria-hidden="true">↗</span>
-                </a>
-                <a class="card" href="https://dvor.bloodypudding.com/" target="_blank" rel="noopener">
-                    <span class="badge"><span class="icon" style="--icon: url(img/icons/fence.svg)" aria-hidden="true"></span></span>
-                    <span class="text"><span class="title">Двор</span><span class="note">Мультиплеерная игра в браузере</span></span>
-                    <span class="arrow" aria-hidden="true">↗</span>
-                </a>
+            </section>
+
+            <section class="games" aria-labelledby="games-title">
+                <h2 id="games-title">Мои игры</h2>
+                <div class="cards">
+                    <a class="card" href="https://pharloom.bloodypudding.com/" target="_blank" rel="noopener">
+                        <span class="badge"><span class="icon" style="--icon: url(img/icons/cat.svg)" aria-hidden="true"></span></span>
+                        <span class="text"><span class="title">Фарлум</span><span class="note">Плюшевый 3D-кот: погладь и покорми</span></span>
+                        <span class="arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <a class="card" href="https://vk.ru/app54942950" target="_blank" rel="noopener">
+                        <span class="badge"><span class="icon" style="--icon: url(img/icons/fence.svg)" aria-hidden="true"></span></span>
+                        <span class="text"><span class="title">Двор</span><span class="note">Мультиплеерная игра в VK Играх</span></span>
+                        <span class="arrow" aria-hidden="true">↗</span>
+                    </a>
+                    <div class="card soon" aria-disabled="true">
+                        <span class="badge"><span class="icon" style="--icon: url(img/icons/dumpling.svg)" aria-hidden="true"></span></span>
+                        <span class="text"><span class="title">Пельменная</span><span class="note">Idle-игра, скоро</span></span>
+                    </div>
+                </div>
             </section>
 
             <section class="icons">
